@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ValBoostShop — Simple Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">V</div>
+        <div>
+          <h1>ValBoostShop</h1>
+          <p class="tag">Cosmetic shop — demo</p>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="themeToggle" class="icon-btn">🌗</button>
+        <button id="cartBtn" class="cart-btn">Cart <span id="cartCount" class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="hero">
+      <h2>Exclusive cosmetic items</h2>
+      <p>Keep the look — simplified, offline, and fast.</p>
+    </section>
+
+    <section class="shop-and-cart">
+      <div class="products" id="products"></div>
+
+      <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+        <h3>Your Cart</h3>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+          <div class="totals">
+            <div>Subtotal</div>
+            <div id="cartTotal">$0.00</div>
+          </div>
+          <div class="cart-actions">
+            <button id="clearCartBtn" class="btn ghost">Clear</button>
+            <button id="checkoutBtn" class="btn primary">Checkout</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>Built as a static demo — no backend. Visuals preserved.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
